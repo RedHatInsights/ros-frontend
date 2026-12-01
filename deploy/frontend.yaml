@@ -23,9 +23,6 @@ objects:
           - /apps/ros
       image: ${IMAGE}:${IMAGE_TAG}
       module:
-        analytics:
-          APIKey: apRCg9V6oMXCcnTingqRYW6m1er4hkCW
-          APIKeyDev: aMINBssUhXV1okzk7ZBaqwdTgtA0ySpg
         manifestLocation: "/apps/ros/fed-mods.json"
         config:
           supportCaseData:
